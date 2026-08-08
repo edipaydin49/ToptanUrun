@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.34829.251
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToptanSatisTakip.Dal", "ToptanSatisTakip.Dal\ToptanSatisTakip.Dal.csproj", "{5211D16E-7DA6-4262-8472-7D1A8684885B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToptanSatisTakip.Bll", "ToptanSatisTakip.Bll\ToptanSatisTakip.Bll.csproj", "{9AC23DCE-ACAE-44CC-BCBE-1EC76D442A61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToptanSatisTakip.UI.Win", "ToptanSatisTakip.UI.Win\ToptanSatisTakip.UI.Win.csproj", "{DE680C98-55F4-4C56-B9EC-C98FADF30286}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToptanSatisTakip.Data", "ToptanSatisTakip.Data\ToptanSatisTakip.Data.csproj", "{431A2E8D-9D13-4C0E-95B0-281F717BEBAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToptanSatisTakip.Model", "ToptanSatisTakip.Model\ToptanSatisTakip.Model.csproj", "{D918D248-0466-4659-B8EA-8967B90E6B04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToptanSatisTakip.Common", "ToptanSatisTakip.Common\ToptanSatisTakip.Common.csproj", "{109E9AEB-E25F-4AE4-9FCA-89AB59B8C5F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToptanSatisTakip.UI.Yonetim", "ToptanSatisTakip.UI.Yonetim\ToptanSatisTakip.UI.Yonetim.csproj", "{9A647053-C9F6-494D-9CA6-310D86308FB7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5211D16E-7DA6-4262-8472-7D1A8684885B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5211D16E-7DA6-4262-8472-7D1A8684885B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5211D16E-7DA6-4262-8472-7D1A8684885B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5211D16E-7DA6-4262-8472-7D1A8684885B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9AC23DCE-ACAE-44CC-BCBE-1EC76D442A61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AC23DCE-ACAE-44CC-BCBE-1EC76D442A61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AC23DCE-ACAE-44CC-BCBE-1EC76D442A61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AC23DCE-ACAE-44CC-BCBE-1EC76D442A61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE680C98-55F4-4C56-B9EC-C98FADF30286}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE680C98-55F4-4C56-B9EC-C98FADF30286}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE680C98-55F4-4C56-B9EC-C98FADF30286}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE680C98-55F4-4C56-B9EC-C98FADF30286}.Release|Any CPU.Build.0 = Release|Any CPU
+		{431A2E8D-9D13-4C0E-95B0-281F717BEBAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{431A2E8D-9D13-4C0E-95B0-281F717BEBAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{431A2E8D-9D13-4C0E-95B0-281F717BEBAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{431A2E8D-9D13-4C0E-95B0-281F717BEBAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D918D248-0466-4659-B8EA-8967B90E6B04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D918D248-0466-4659-B8EA-8967B90E6B04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D918D248-0466-4659-B8EA-8967B90E6B04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D918D248-0466-4659-B8EA-8967B90E6B04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{109E9AEB-E25F-4AE4-9FCA-89AB59B8C5F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{109E9AEB-E25F-4AE4-9FCA-89AB59B8C5F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{109E9AEB-E25F-4AE4-9FCA-89AB59B8C5F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{109E9AEB-E25F-4AE4-9FCA-89AB59B8C5F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A647053-C9F6-494D-9CA6-310D86308FB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A647053-C9F6-494D-9CA6-310D86308FB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A647053-C9F6-494D-9CA6-310D86308FB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A647053-C9F6-494D-9CA6-310D86308FB7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {288A95BD-536E-4820-A3C5-D2C01CFCA7CA}
+	EndGlobalSection
+EndGlobal

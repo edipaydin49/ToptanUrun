@@ -1,0 +1,1968 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DE680C98-55F4-4C56-B9EC-C98FADF30286}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ToptanSatisTakip.UI.Win</RootNamespace>
+    <AssemblyName>ToptanSatisTakip.UI.Win</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.Desktop.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Diagram.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Drawing.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Map.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Pdf.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Printing.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.TreeMap.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v22.2.UI, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v22.2.UI, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v22.2.Wizard, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraDiagram.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGantt.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v22.2.Core, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v22.2.Win, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraMap.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeMap.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeMap.v22.2.UI, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraVerticalGrid.v22.2, Version=22.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.4078.44, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.4078.44\lib\net462\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.4078.44, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.4078.44\lib\net462\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.4078.44, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.4078.44\lib\net462\Microsoft.Web.WebView2.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\BankaForms\BankaEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BankaForms\BankaEditForm.Designer.cs">
+      <DependentUpon>BankaEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BankaForms\BankaListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BankaForms\BankaListForm.Designer.cs">
+      <DependentUpon>BankaListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BankaHareketleriForms\BankaHareketleriListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BankaHareketleriForms\BankaHareketleriListForm.designer.cs">
+      <DependentUpon>BankaHareketleriListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BankaHesapForms\BankaHesapEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BankaHesapForms\BankaHesapEditForm.Designer.cs">
+      <DependentUpon>BankaHesapEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BankaHesapForms\BankaHesapListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BankaHesapForms\BankaHesapListForm.Designer.cs">
+      <DependentUpon>BankaHesapListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BankaSubeForms\BankaSubeEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BankaSubeForms\BankaSubeEditForm.Designer.cs">
+      <DependentUpon>BankaSubeEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BankaSubeForms\BankaSubeListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BankaSubeForms\BankaSubeListForm.Designer.cs">
+      <DependentUpon>BankaSubeListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BaseEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BaseEditForm.Designer.cs">
+      <DependentUpon>BaseEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BaseListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BaseListForm.Designer.cs">
+      <DependentUpon>BaseListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BelgeEkleriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BelgeEkleriForm.Designer.cs">
+      <DependentUpon>BelgeEkleriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BelgeZinciriForm.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Forms\BaseForms\BelgeZinciriForm.Designer.cs">
+      <DependentUpon>BelgeZinciriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BirimForms\BirimEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BirimForms\BirimEditForm.Designer.cs">
+      <DependentUpon>BirimEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BirimForms\BirimListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BirimForms\BirimListForm.Designer.cs">
+      <DependentUpon>BirimListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BolgeForms\BolgeEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BolgeForms\BolgeEditForm.Designer.cs">
+      <DependentUpon>BolgeEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BolgeForms\BolgeListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BolgeForms\BolgeListForm.Designer.cs">
+      <DependentUpon>BolgeListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CariForms\CariEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CariForms\CariEditForm.Designer.cs">
+      <DependentUpon>CariEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CariForms\CariHareketleriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CariForms\CariHareketleriForm.Designer.cs">
+      <DependentUpon>CariHareketleriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CariForms\CariListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CariForms\CariListForm.Designer.cs">
+      <DependentUpon>CariListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CekSenetPortfoyForms\CekSenetHareketleriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CekSenetPortfoyForms\CekSenetHareketleriForm.Designer.cs">
+      <DependentUpon>CekSenetHareketleriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CekSenetPortfoyForms\CekSenetPortfoyListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CekSenetPortfoyForms\CekSenetPortfoyListForm.Designer.cs">
+      <DependentUpon>CekSenetPortfoyListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DashboardForms\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DashboardForms\Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DashboardForms\DashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DashboardForms\DashboardForm.Designer.cs">
+      <DependentUpon>DashboardForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DepartmanForms\DepartmanEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DepartmanForms\DepartmanEditForm.Designer.cs">
+      <DependentUpon>DepartmanEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DepartmanForms\DepartmanListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DepartmanForms\DepartmanListForm.Designer.cs">
+      <DependentUpon>DepartmanListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DepoForms\DepoEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DepoForms\DepoEditForm.Designer.cs">
+      <DependentUpon>DepoEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DepoForms\DepoListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DepoForms\DepoListForm.Designer.cs">
+      <DependentUpon>DepoListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EFaturaForms\EFaturaListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EFaturaForms\EFaturaListForm.Designer.cs">
+      <DependentUpon>EFaturaListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FiltreForms\FiltreEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FiltreForms\FiltreEditForm.Designer.cs">
+      <DependentUpon>FiltreEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FiltreForms\FiltreListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FiltreForms\FiltreListForm.Designer.cs">
+      <DependentUpon>FiltreListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FiyatListesiForms\FiyatListesiEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FiyatListesiForms\FiyatListesiEditForm.Designer.cs">
+      <DependentUpon>FiyatListesiEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FiyatListesiForms\FiyatListesiListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FiyatListesiForms\FiyatListesiListForm.Designer.cs">
+      <DependentUpon>FiyatListesiListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GecikmeAciklamalariForms\GecikmeAciklamalariEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GecikmeAciklamalariForms\GecikmeAciklamalariEditForm.Designer.cs">
+      <DependentUpon>GecikmeAciklamalariEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GecikmeAciklamalariForms\GecikmeAciklamalariListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GecikmeAciklamalariForms\GecikmeAciklamalariListForm.Designer.cs">
+      <DependentUpon>GecikmeAciklamalariListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HesapPlaniForms\HesapPlaniEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HesapPlaniForms\HesapPlaniEditForm.Designer.cs">
+      <DependentUpon>HesapPlaniEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HesapPlaniForms\HesapPlaniListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HesapPlaniForms\HesapPlaniListForm.Designer.cs">
+      <DependentUpon>HesapPlaniListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IlceForms\IlceEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IlceForms\IlceEditForm.Designer.cs">
+      <DependentUpon>IlceEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IlceForms\IlceListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IlceForms\IlceListForm.Designer.cs">
+      <DependentUpon>IlceListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IlForms\IlEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IlForms\IlEditForm.Designer.cs">
+      <DependentUpon>IlEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IlForms\IlListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IlForms\IlListForm.Designer.cs">
+      <DependentUpon>IlListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IndirimForms\IndirimEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IndirimForms\IndirimEditForm.Designer.cs">
+      <DependentUpon>IndirimEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IndirimForms\IndirimListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IndirimForms\IndirimListForm.Designer.cs">
+      <DependentUpon>IndirimListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IndirimTuruForms\IndirimTuruEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IndirimTuruForms\IndirimTuruEditForm.Designer.cs">
+      <DependentUpon>IndirimTuruEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IndirimTuruForms\IndirimTuruListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IndirimTuruForms\IndirimTuruListForm.Designer.cs">
+      <DependentUpon>IndirimTuruListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IrsaliyeForms\IrsaliyeEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IrsaliyeForms\IrsaliyeEditForm.Designer.cs">
+      <DependentUpon>IrsaliyeEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IrsaliyeForms\IrsaliyeListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IrsaliyeForms\IrsaliyeListForm.Designer.cs">
+      <DependentUpon>IrsaliyeListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KasaForms\KasaEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KasaForms\KasaEditForm.Designer.cs">
+      <DependentUpon>KasaEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KasaForms\KasaListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KasaForms\KasaListForm.Designer.cs">
+      <DependentUpon>KasaListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KasaHareketleriForms\KasaHareketleriForms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KasaHareketleriForms\KasaHareketleriForms.Designer.cs">
+      <DependentUpon>KasaHareketleriForms.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KonumSecForms\KonumEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KonumSecForms\KonumEditForm.Designer.cs">
+      <DependentUpon>KonumEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KullaniciBirimYetkileriForms\KullaniciBirimYetkileriEkleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KullaniciBirimYetkileriForms\KullaniciBirimYetkileriEkleForm.Designer.cs">
+      <DependentUpon>KullaniciBirimYetkileriEkleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KullaniciBirimYetkileriForms\KullaniciBirimYetkileriListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KullaniciBirimYetkileriForms\KullaniciBirimYetkileriListForm.Designer.cs">
+      <DependentUpon>KullaniciBirimYetkileriListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KullaniciForms\KullaniciEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KullaniciForms\KullaniciEditForm.Designer.cs">
+      <DependentUpon>KullaniciEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\KullaniciForms\KullaniciListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KullaniciForms\KullaniciListForm.Designer.cs">
+      <DependentUpon>KullaniciListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MakbuzForms\MakbuzEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MakbuzForms\MakbuzEditForm.Designer.cs">
+      <DependentUpon>MakbuzEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MakbuzForms\MakbuzListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MakbuzForms\MakbuzListForm.Designer.cs">
+      <DependentUpon>MakbuzListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MarkaForms\MarkaEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MarkaForms\MarkaEditForm.Designer.cs">
+      <DependentUpon>MarkaEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MarkaForms\MarkaListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MarkaForms\MarkaListForm.Designer.cs">
+      <DependentUpon>MarkaListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MasrafHareketiForms\MasrafHareketiEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MasrafHareketiForms\MasrafHareketiEditForm.Designer.cs">
+      <DependentUpon>MasrafHareketiEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MasrafHareketiForms\MasrafHareketiListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MasrafHareketiForms\MasrafHareketiListForm.Designer.cs">
+      <DependentUpon>MasrafHareketiListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MasrafMerkeziForms\MasrafMerkeziEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MasrafMerkeziForms\MasrafMerkeziEditForm.Designer.cs">
+      <DependentUpon>MasrafMerkeziEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MasrafMerkeziForms\MasrafMerkeziListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MasrafMerkeziForms\MasrafMerkeziListForm.Designer.cs">
+      <DependentUpon>MasrafMerkeziListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MuhasebeFisiForms\MuhasebeFisiEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MuhasebeFisiForms\MuhasebeFisiEditForm.Designer.cs">
+      <DependentUpon>MuhasebeFisiEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MuhasebeFisiForms\MuhasebeFisiListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MuhasebeFisiForms\MuhasebeFisiListForm.Designer.cs">
+      <DependentUpon>MuhasebeFisiListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\OdemeBilgileriForms\OdemeBilgileriListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OdemeBilgileriForms\OdemeBilgileriListForm.Designer.cs">
+      <DependentUpon>OdemeBilgileriListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\OdemeTuruForms\OdemeTuruEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OdemeTuruForms\OdemeTuruEditForm.Designer.cs">
+      <DependentUpon>OdemeTuruEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\OdemeTuruForms\OdemeTuruListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OdemeTuruForms\OdemeTuruListForm.Designer.cs">
+      <DependentUpon>OdemeTuruListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\OzelKodForms\OzelKodEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OzelKodForms\OzelKodEditForm.Designer.cs">
+      <DependentUpon>OzelKodEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\OzelKodForms\OzelKodListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OzelKodForms\OzelKodListForm.Designer.cs">
+      <DependentUpon>OzelKodListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PersonelForms\PersonelEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PersonelForms\PersonelEditForm.Designer.cs">
+      <DependentUpon>PersonelEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PersonelForms\PersonelListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PersonelForms\PersonelListForm.Designer.cs">
+      <DependentUpon>PersonelListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PlasiyerForms\PlasiyerEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PlasiyerForms\PlasiyerEditForm.Designer.cs">
+      <DependentUpon>PlasiyerEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PlasiyerForms\PlasiyerListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PlasiyerForms\PlasiyerListForm.Designer.cs">
+      <DependentUpon>PlasiyerListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PromosyonForms\PromosyonEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PromosyonForms\PromosyonEditForm.Designer.cs">
+      <DependentUpon>PromosyonEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PromosyonForms\PromosyonListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PromosyonForms\PromosyonListForm.Designer.cs">
+      <DependentUpon>PromosyonListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\CariEkstreParametreForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\CariEkstreParametreForm.Designer.cs">
+      <DependentUpon>CariEkstreParametreForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\CariHesapEkstresiForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\CariHesapEkstresiForm.Designer.cs">
+      <DependentUpon>CariHesapEkstresiForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\IslemGunluguListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\IslemGunluguListForm.Designer.cs">
+      <DependentUpon>IslemGunluguListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\KarZararRaporuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\KarZararRaporuForm.Designer.cs">
+      <DependentUpon>KarZararRaporuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\RaporEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\RaporEditForm.Designer.cs">
+      <DependentUpon>RaporEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\RaporListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\RaporListForm.Designer.cs">
+      <DependentUpon>RaporListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\SatisRaporuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\SatisRaporuForm.Designer.cs">
+      <DependentUpon>SatisRaporuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\StokDurumRaporuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\StokDurumRaporuForm.Designer.cs">
+      <DependentUpon>StokDurumRaporuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\TabloDokumParametreleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\TabloDokumParametreleri.Designer.cs">
+      <DependentUpon>TabloDokumParametreleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\TarihAraligiSecForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\TarihAraligiSecForm.Designer.cs">
+      <DependentUpon>TarihAraligiSecForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RaporForms\YaslandirmaRaporuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RaporForms\YaslandirmaRaporuForm.Designer.cs">
+      <DependentUpon>YaslandirmaRaporuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RolForms\RolEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RolForms\RolEditForm.Designer.cs">
+      <DependentUpon>RolEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RolForms\RolListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RolForms\RolListForm.Designer.cs">
+      <DependentUpon>RolListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RolForms\RolYetkiKartlariListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RolForms\RolYetkiKartlariListForm.Designer.cs">
+      <DependentUpon>RolYetkiKartlariListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaFaturaForms\SatinAlmaFaturaEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaFaturaForms\SatinAlmaFaturaEditForm.Designer.cs">
+      <DependentUpon>SatinAlmaFaturaEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaFaturaForms\SatinAlmaFaturaListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaFaturaForms\SatinAlmaFaturaListForm.Designer.cs">
+      <DependentUpon>SatinAlmaFaturaListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaIrsaliyeForms\SatinAlmaIrsaliyeEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaIrsaliyeForms\SatinAlmaIrsaliyeEditForm.Designer.cs">
+      <DependentUpon>SatinAlmaIrsaliyeEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaIrsaliyeForms\SatinAlmaIrsaliyeListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaIrsaliyeForms\SatinAlmaIrsaliyeListForm.Designer.cs">
+      <DependentUpon>SatinAlmaIrsaliyeListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaSiparisForms\SatinAlmaSiparisEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaSiparisForms\SatinAlmaSiparisEditForm.Designer.cs">
+      <DependentUpon>SatinAlmaSiparisEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaSiparisForms\SatinAlmaSiparisListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatinAlmaSiparisForms\SatinAlmaSiparisListForm.Designer.cs">
+      <DependentUpon>SatinAlmaSiparisListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\CekSenetEkleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\CekSenetEkleForm.Designer.cs">
+      <DependentUpon>CekSenetEkleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\GeriOdemeYapForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\GeriOdemeYapForm.Designer.cs">
+      <DependentUpon>GeriOdemeYapForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\SatisFaturaEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\SatisFaturaEditForm.Designer.cs">
+      <DependentUpon>SatisFaturaEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\SatisFaturaListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SatisFaturaForms\SatisFaturaListForm.Designer.cs">
+      <DependentUpon>SatisFaturaListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SiparisForms\SiparisEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SiparisForms\SiparisEditForm.Designer.cs">
+      <DependentUpon>SiparisEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SiparisForms\SiparisListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SiparisForms\SiparisListForm.Designer.cs">
+      <DependentUpon>SiparisListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SistemForms\SenkronizasyonForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SistemForms\SenkronizasyonForm.Designer.cs">
+      <DependentUpon>SenkronizasyonForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StokForms\SiparisOnerisiForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StokForms\SiparisOnerisiForm.Designer.cs">
+      <DependentUpon>SiparisOnerisiForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StokForms\StokEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StokForms\StokEditForm.Designer.cs">
+      <DependentUpon>StokEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StokForms\StokListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StokForms\StokListForm.Designer.cs">
+      <DependentUpon>StokListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StokHareketForms\DepoTransferForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StokHareketForms\DepoTransferForm.Designer.cs">
+      <DependentUpon>DepoTransferForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StokHareketForms\StokHareketEkleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StokHareketForms\StokHareketEkleForm.Designer.cs">
+      <DependentUpon>StokHareketEkleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StokHareketForms\StokHareketleriListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StokHareketForms\StokHareketleriListForm.Designer.cs">
+      <DependentUpon>StokHareketleriListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SubeForms\SubeEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SubeForms\SubeEditForm.Designer.cs">
+      <DependentUpon>SubeEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SubeForms\SubeListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SubeForms\SubeListForm.Designer.cs">
+      <DependentUpon>SubeListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UrunGrubuForms\UrunGrubuEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UrunGrubuForms\UrunGrubuEditForm.Designer.cs">
+      <DependentUpon>UrunGrubuEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UrunGrubuForms\UrunGrubuListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UrunGrubuForms\UrunGrubuListForm.Designer.cs">
+      <DependentUpon>UrunGrubuListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UrunKategorisiForms\UrunKategorisiEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UrunKategorisiForms\UrunKategorisiEditForm.Designer.cs">
+      <DependentUpon>UrunKategorisiEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UrunKategorisiForms\UrunKategorisiListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UrunKategorisiForms\UrunKategorisiListForm.Designer.cs">
+      <DependentUpon>UrunKategorisiListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\VaryantForms\VaryantEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\VaryantForms\VaryantEditForm.Designer.cs">
+      <DependentUpon>VaryantEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\VaryantForms\VaryantListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\VaryantForms\VaryantListForm.Designer.cs">
+      <DependentUpon>VaryantListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\YonetimPaneliForms\YonetimPaneliForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\YonetimPaneliForms\YonetimPaneliForm.Designer.cs">
+      <DependentUpon>YonetimPaneliForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Functions\FileFunctions.cs" />
+    <Compile Include="Functions\FilterFunctions.cs" />
+    <Compile Include="Functions\GeneralFunctions.cs" />
+    <Compile Include="Functions\SelectPictureFunctions.cs" />
+    <Compile Include="Functions\SelectRepositoryFunctions.cs" />
+    <Compile Include="Functions\SelectRowFunctions.cs" />
+    <Compile Include="Functions\TablePrintingFunctions.cs" />
+    <Compile Include="Functions\YaziyaCevir.cs" />
+    <Compile Include="GeneralForms\AnaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralForms\AnaForm.Designer.cs">
+      <DependentUpon>AnaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralForms\EFaturaApiAyarlariEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralForms\EFaturaApiAyarlariEditForm.Designer.cs">
+      <DependentUpon>EFaturaApiAyarlariEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralForms\GirisForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralForms\GirisForm.Designer.cs">
+      <DependentUpon>GirisForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralForms\KullaniciParametreEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralForms\KullaniciParametreEditForm.Designer.cs">
+      <DependentUpon>KullaniciParametreEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralForms\KurumBilgileriEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralForms\KurumBilgileriEditForm.Designer.cs">
+      <DependentUpon>KurumBilgileriEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralForms\MailParametreEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralForms\MailParametreEditForm.Designer.cs">
+      <DependentUpon>MailParametreEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralForms\MesajAyarlariEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralForms\MesajAyarlariEditForm.Designer.cs">
+      <DependentUpon>MesajAyarlariEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Interfaces\IStatusBarAciklama.cs" />
+    <Compile Include="Interfaces\IStatusBarKisayol.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Show\Interfaces\IBaseFormShow.cs" />
+    <Compile Include="Show\ShowEditForms.cs" />
+    <Compile Include="Show\ShowEditReports.cs" />
+    <Compile Include="Show\ShowListForms.cs" />
+    <Compile Include="Show\ShowRibbonForms.cs" />
+    <Compile Include="UserControls\BasitCubukGrafik.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\Grid\MyBandedGridControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\Grid\MyGridControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyButtonEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyCalcEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyCardEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyCheckedComboBoxEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyCheckEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyColorPickEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyComboBoxEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyDataLayoutControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyDateEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyEmailTextEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyFilterControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyHyperLinkLabelControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyIbanTextEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyKdvSpinEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyKodTextEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyLookUpEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyMemoEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyParaEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyPictureEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MySimpleButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MySpinEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyTcKimlikNoTextEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyTelefonNoTextEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyTextEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyToggleSwitch.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\MyXtraReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\Navigators\InsUptNavigator.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\Navigators\InsUptNavigator.Designer.cs">
+      <DependentUpon>InsUptNavigator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Controls\Navigators\LongNavigator.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\Navigators\LongNavigator.Designer.cs">
+      <DependentUpon>LongNavigator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Controls\Navigators\SmallNavigator.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Controls\Navigators\SmallNavigator.Designer.cs">
+      <DependentUpon>SmallNavigator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\Base\BaseTablo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\Base\BaseTablo.Designer.cs">
+      <DependentUpon>BaseTablo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\FiyatListesiEditFormTable\FiyatListesiKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\FiyatListesiEditFormTable\FiyatListesiKalemleriTable.Designer.cs">
+      <DependentUpon>FiyatListesiKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\GenelEditFormTable\KullaniciYetkileriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\GenelEditFormTable\KullaniciYetkileriTable.Designer.cs">
+      <DependentUpon>KullaniciYetkileriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\GenelEditFormTable\RolYetkileriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\GenelEditFormTable\RolYetkileriTable.Designer.cs">
+      <DependentUpon>RolYetkileriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\IndirimEditFormTable\IndirimUrunBilgileriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\IndirimEditFormTable\IndirimUrunBilgileriTable.Designer.cs">
+      <DependentUpon>IndirimUrunBilgileriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\IrsaliyeEditFormTable\IrsaliyeKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\IrsaliyeEditFormTable\IrsaliyeKalemleriTable.Designer.cs">
+      <DependentUpon>IrsaliyeKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\MuhasebeFisiEditFormTable\MuhasebeFisKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\MuhasebeFisiEditFormTable\MuhasebeFisKalemleriTable.Designer.cs">
+      <DependentUpon>MuhasebeFisKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatinAlmaFaturaEditFormTable\SatinAlmaFaturaKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatinAlmaFaturaEditFormTable\SatinAlmaFaturaKalemleriTable.Designer.cs">
+      <DependentUpon>SatinAlmaFaturaKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatinAlmaIrsaliyeEditFormTable\SatinAlmaIrsaliyeKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatinAlmaIrsaliyeEditFormTable\SatinAlmaIrsaliyeKalemleriTable.Designer.cs">
+      <DependentUpon>SatinAlmaIrsaliyeKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatinAlmaSiparisEditFormTable\SatinAlmaSiparisKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatinAlmaSiparisEditFormTable\SatinAlmaSiparisKalemleriTable.Designer.cs">
+      <DependentUpon>SatinAlmaSiparisKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatisFaturaEditFormTable\SatisFaturaKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SatisFaturaEditFormTable\SatisFaturaKalemleriTable.Designer.cs">
+      <DependentUpon>SatisFaturaKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SiparisEditFormTable\SiparisKalemleriTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\UserControl\SiparisEditFormTable\SiparisKalemleriTable.Designer.cs">
+      <DependentUpon>SiparisKalemleriTable.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\BankaForms\BankaEditForm.resx">
+      <DependentUpon>BankaEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BankaForms\BankaListForm.resx">
+      <DependentUpon>BankaListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BankaHareketleriForms\BankaHareketleriListForm.resx">
+      <DependentUpon>BankaHareketleriListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BankaHesapForms\BankaHesapEditForm.resx">
+      <DependentUpon>BankaHesapEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BankaHesapForms\BankaHesapListForm.resx">
+      <DependentUpon>BankaHesapListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BankaSubeForms\BankaSubeEditForm.resx">
+      <DependentUpon>BankaSubeEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BankaSubeForms\BankaSubeListForm.resx">
+      <DependentUpon>BankaSubeListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BaseForms\BaseEditForm.resx">
+      <DependentUpon>BaseEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BaseForms\BaseListForm.resx">
+      <DependentUpon>BaseListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BaseForms\BelgeZinciriForm.resx">
+      <DependentUpon>BelgeZinciriForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BirimForms\BirimEditForm.resx">
+      <DependentUpon>BirimEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BirimForms\BirimListForm.resx">
+      <DependentUpon>BirimListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BolgeForms\BolgeEditForm.resx">
+      <DependentUpon>BolgeEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BolgeForms\BolgeListForm.resx">
+      <DependentUpon>BolgeListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CariForms\CariEditForm.resx">
+      <DependentUpon>CariEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CariForms\CariHareketleriForm.resx">
+      <DependentUpon>CariHareketleriForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CariForms\CariListForm.resx">
+      <DependentUpon>CariListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CekSenetPortfoyForms\CekSenetHareketleriForm.resx">
+      <DependentUpon>CekSenetHareketleriForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DashboardForms\Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DashboardForms\DashboardForm.resx">
+      <DependentUpon>DashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DepoForms\DepoEditForm.resx">
+      <DependentUpon>DepoEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DepoForms\DepoListForm.resx">
+      <DependentUpon>DepoListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FiltreForms\FiltreEditForm.resx">
+      <DependentUpon>FiltreEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FiltreForms\FiltreListForm.resx">
+      <DependentUpon>FiltreListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FiyatListesiForms\FiyatListesiEditForm.resx">
+      <DependentUpon>FiyatListesiEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GecikmeAciklamalariForms\GecikmeAciklamalariEditForm.resx">
+      <DependentUpon>GecikmeAciklamalariEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GecikmeAciklamalariForms\GecikmeAciklamalariListForm.resx">
+      <DependentUpon>GecikmeAciklamalariListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HesapPlaniForms\HesapPlaniEditForm.resx">
+      <DependentUpon>HesapPlaniEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HesapPlaniForms\HesapPlaniListForm.resx">
+      <DependentUpon>HesapPlaniListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IlceForms\IlceEditForm.resx">
+      <DependentUpon>IlceEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IlceForms\IlceListForm.resx">
+      <DependentUpon>IlceListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IlForms\IlEditForm.resx">
+      <DependentUpon>IlEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IlForms\IlListForm.resx">
+      <DependentUpon>IlListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IndirimForms\IndirimEditForm.resx">
+      <DependentUpon>IndirimEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IndirimForms\IndirimListForm.resx">
+      <DependentUpon>IndirimListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IndirimTuruForms\IndirimTuruEditForm.resx">
+      <DependentUpon>IndirimTuruEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IndirimTuruForms\IndirimTuruListForm.resx">
+      <DependentUpon>IndirimTuruListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IrsaliyeForms\IrsaliyeEditForm.resx">
+      <DependentUpon>IrsaliyeEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KasaForms\KasaEditForm.resx">
+      <DependentUpon>KasaEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KasaForms\KasaListForm.resx">
+      <DependentUpon>KasaListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KonumSecForms\KonumEditForm.resx">
+      <DependentUpon>KonumEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KullaniciBirimYetkileriForms\KullaniciBirimYetkileriEkleForm.resx">
+      <DependentUpon>KullaniciBirimYetkileriEkleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\KullaniciForms\KullaniciEditForm.resx">
+      <DependentUpon>KullaniciEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MakbuzForms\MakbuzEditForm.resx">
+      <DependentUpon>MakbuzEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MarkaForms\MarkaEditForm.resx">
+      <DependentUpon>MarkaEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MarkaForms\MarkaListForm.resx">
+      <DependentUpon>MarkaListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MasrafHareketiForms\MasrafHareketiEditForm.resx">
+      <DependentUpon>MasrafHareketiEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MasrafHareketiForms\MasrafHareketiListForm.resx">
+      <DependentUpon>MasrafHareketiListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MuhasebeFisiForms\MuhasebeFisiEditForm.resx">
+      <DependentUpon>MuhasebeFisiEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OdemeTuruForms\OdemeTuruEditForm.resx">
+      <DependentUpon>OdemeTuruEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OdemeTuruForms\OdemeTuruListForm.resx">
+      <DependentUpon>OdemeTuruListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OzelKodForms\OzelKodEditForm.resx">
+      <DependentUpon>OzelKodEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\OzelKodForms\OzelKodListForm.resx">
+      <DependentUpon>OzelKodListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PlasiyerForms\PlasiyerEditForm.resx">
+      <DependentUpon>PlasiyerEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PlasiyerForms\PlasiyerListForm.resx">
+      <DependentUpon>PlasiyerListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PromosyonForms\PromosyonEditForm.resx">
+      <DependentUpon>PromosyonEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PromosyonForms\PromosyonListForm.resx">
+      <DependentUpon>PromosyonListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RaporForms\CariEkstreParametreForm.resx">
+      <DependentUpon>CariEkstreParametreForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RaporForms\IslemGunluguListForm.resx">
+      <DependentUpon>IslemGunluguListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RaporForms\KarZararRaporuForm.resx">
+      <DependentUpon>KarZararRaporuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RaporForms\SatisRaporuForm.resx">
+      <DependentUpon>SatisRaporuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RaporForms\StokDurumRaporuForm.resx">
+      <DependentUpon>StokDurumRaporuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RaporForms\TabloDokumParametreleri.resx">
+      <DependentUpon>TabloDokumParametreleri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RaporForms\TarihAraligiSecForm.resx">
+      <DependentUpon>TarihAraligiSecForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RolForms\RolEditForm.resx">
+      <DependentUpon>RolEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RolForms\RolYetkiKartlariListForm.resx">
+      <DependentUpon>RolYetkiKartlariListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SatinAlmaFaturaForms\SatinAlmaFaturaEditForm.resx">
+      <DependentUpon>SatinAlmaFaturaEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SatinAlmaIrsaliyeForms\SatinAlmaIrsaliyeEditForm.resx">
+      <DependentUpon>SatinAlmaIrsaliyeEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SatinAlmaSiparisForms\SatinAlmaSiparisEditForm.resx">
+      <DependentUpon>SatinAlmaSiparisEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SatisFaturaForms\GeriOdemeYapForm.resx">
+      <DependentUpon>GeriOdemeYapForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SatisFaturaForms\SatisFaturaEditForm.resx">
+      <DependentUpon>SatisFaturaEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SiparisForms\SiparisEditForm.resx">
+      <DependentUpon>SiparisEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StokForms\SiparisOnerisiForm.resx">
+      <DependentUpon>SiparisOnerisiForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StokForms\StokEditForm.resx">
+      <DependentUpon>StokEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StokForms\StokListForm.resx">
+      <DependentUpon>StokListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StokHareketForms\DepoTransferForm.resx">
+      <DependentUpon>DepoTransferForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StokHareketForms\StokHareketEkleForm.resx">
+      <DependentUpon>StokHareketEkleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StokHareketForms\StokHareketleriListForm.resx">
+      <DependentUpon>StokHareketleriListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SubeForms\SubeEditForm.resx">
+      <DependentUpon>SubeEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SubeForms\SubeListForm.resx">
+      <DependentUpon>SubeListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UrunGrubuForms\UrunGrubuEditForm.resx">
+      <DependentUpon>UrunGrubuEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UrunGrubuForms\UrunGrubuListForm.resx">
+      <DependentUpon>UrunGrubuListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UrunKategorisiForms\UrunKategorisiEditForm.resx">
+      <DependentUpon>UrunKategorisiEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UrunKategorisiForms\UrunKategorisiListForm.resx">
+      <DependentUpon>UrunKategorisiListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\VaryantForms\VaryantEditForm.resx">
+      <DependentUpon>VaryantEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\VaryantForms\VaryantListForm.resx">
+      <DependentUpon>VaryantListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\YonetimPaneliForms\YonetimPaneliForm.resx">
+      <DependentUpon>YonetimPaneliForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GeneralForms\AnaForm.resx">
+      <DependentUpon>AnaForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GeneralForms\EFaturaApiAyarlariEditForm.resx">
+      <DependentUpon>EFaturaApiAyarlariEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GeneralForms\GirisForm.resx">
+      <DependentUpon>GirisForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GeneralForms\KurumBilgileriEditForm.resx">
+      <DependentUpon>KurumBilgileriEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GeneralForms\MailParametreEditForm.resx">
+      <DependentUpon>MailParametreEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GeneralForms\MesajAyarlariEditForm.resx">
+      <DependentUpon>MesajAyarlariEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UserControls\Controls\Navigators\InsUptNavigator.resx">
+      <DependentUpon>InsUptNavigator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Controls\Navigators\LongNavigator.resx">
+      <DependentUpon>LongNavigator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Controls\Navigators\SmallNavigator.resx">
+      <DependentUpon>SmallNavigator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\UserControl\Base\BaseTablo.resx">
+      <DependentUpon>BaseTablo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\UserControl\IndirimEditFormTable\IndirimUrunBilgileriTable.resx">
+      <DependentUpon>IndirimUrunBilgileriTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\UserControl\IrsaliyeEditFormTable\IrsaliyeKalemleriTable.resx">
+      <DependentUpon>IrsaliyeKalemleriTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\UserControl\SatinAlmaFaturaEditFormTable\SatinAlmaFaturaKalemleriTable.resx">
+      <DependentUpon>SatinAlmaFaturaKalemleriTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\UserControl\SatinAlmaIrsaliyeEditFormTable\SatinAlmaIrsaliyeKalemleriTable.resx">
+      <DependentUpon>SatinAlmaIrsaliyeKalemleriTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\UserControl\SatisFaturaEditFormTable\SatisFaturaKalemleriTable.resx">
+      <DependentUpon>SatisFaturaKalemleriTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\UserControl\SiparisEditFormTable\SiparisKalemleriTable.resx">
+      <DependentUpon>SiparisKalemleriTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addfile_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addfile_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reset_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reset_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deletelist_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deletelist_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suggestion_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suggestion_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\apply_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\apply_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\crossdatasourcefiltering _16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\crossdatasourcefiltering_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\weekend_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\weekend_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\print_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\print_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\export_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\export_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comment_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="image\" />
+    <Folder Include="Reports\FormReports\Base\" />
+    <Folder Include="UserControls\KullaniciBirimYetkileriEditFormTable\" />
+    <Folder Include="UserControls\UserControl\TahakkukEditFormTable\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ToptanSatisTakip.Bll\ToptanSatisTakip.Bll.csproj">
+      <Project>{9ac23dce-acae-44cc-bcbe-1ec76d442a61}</Project>
+      <Name>ToptanSatisTakip.Bll</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ToptanSatisTakip.Common\ToptanSatisTakip.Common.csproj">
+      <Project>{109e9aeb-e25f-4ae4-9fca-89ab59b8c5f3}</Project>
+      <Name>ToptanSatisTakip.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ToptanSatisTakip.Dal\ToptanSatisTakip.Dal.csproj">
+      <Project>{5211d16e-7da6-4262-8472-7d1a8684885b}</Project>
+      <Name>ToptanSatisTakip.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ToptanSatisTakip.Data\ToptanSatisTakip.Data.csproj">
+      <Project>{431a2e8d-9d13-4c0e-95b0-281f717bebad}</Project>
+      <Name>ToptanSatisTakip.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ToptanSatisTakip.Model\ToptanSatisTakip.Model.csproj">
+      <Project>{d918d248-0466-4659-b8ea-8967b90e6b04}</Project>
+      <Name>ToptanSatisTakip.Model</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doublenext_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doubleprev_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\last_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\next_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prev_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doublenext_16x161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doubleprev_16x161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_16x161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\last_16x161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\next_16x161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prev_16x161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_16x162.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\last_16x162.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\next_16x162.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prev_16x162.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doublenext_16x162.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doubleprev_16x162.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_16x163.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\last_16x163.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\next_16x163.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prev_16x163.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documentmap_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documentmap_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\opendoc_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\opendoc_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medium_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medium_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\feature_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\feature_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\database_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\database_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\groupfooter_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\groupfooter_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\groupheader_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\groupheader_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\createmodeldifferences_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\createmodeldifferences_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pielabelsdatalabels2_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pielabelsdatalabels2_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\editdatasource_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\editdatasource_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boproductgroup_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boproductgroup_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\percentstyle  copy_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\formatnumberdecreasedecimal_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\formatnumberdecreasedecimal_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reportlayoutpivottable_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reportlayoutpivottable_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\role_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\role_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sortfilter_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sortfilter_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\assigntome_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\assigntome_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wraptext2_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wraptext2_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\publicfix_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\publicfix_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cards_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cards_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\panelbottom_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\panelbottom_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hideproduct_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hideproduct_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\navigate_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\navigate_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mailmerge_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mailmerge_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mailmerge_32x321.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mailmerge_16x161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\geopointmap_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\geopointmap_32x321.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\geopointmap_16x16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\Ana_Sayfa_16x16.png" />
+    <Content Include="Resources\Ana_Sayfa_32x32.png" />
+    <Content Include="Resources\Avukata_Gonderme_16x16.png" />
+    <Content Include="Resources\Avukata_Gonderme_32x32.png" />
+    <Content Include="Resources\Avukat_Yoluyla_Tahsil_Etme_16x16.png" />
+    <Content Include="Resources\Avukat_Yoluyla_Tahsil_Etme_32x32.png" />
+    <Content Include="Resources\Bagli_Kartlar_16x16.png" />
+    <Content Include="Resources\Bagli_Kartlar_32x32.png" />
+    <Content Include="Resources\Bankaya_Tahsile_Gonderme_16x16.png" />
+    <Content Include="Resources\Bankaya_Tahsile_Gonderme_32x32.png" />
+    <Content Include="Resources\Banka_Hesap_Kartlari_16x16.png" />
+    <Content Include="Resources\Banka_Hesap_Kartlari_32x32.png" />
+    <Content Include="Resources\Banka_Kartlari_16x16.png" />
+    <Content Include="Resources\Banka_Kartlari_32x32.png" />
+    <Content Include="Resources\Banka_Sube_Kartlari_16x16.png" />
+    <Content Include="Resources\Banka_Sube_Kartlari_32x32.png" />
+    <Content Include="Resources\Banka_Yoluyla_Tahsil_Etme_16x16.png" />
+    <Content Include="Resources\Banka_Yoluyla_Tahsil_Etme_32x32.png" />
+    <Content Include="Resources\Baski_Onizleme_16x16.png" />
+    <Content Include="Resources\Baski_Onizleme_32x32.png" />
+    <Content Include="Resources\Belge_Hareketleri_16x16.png" />
+    <Content Include="Resources\Belge_Hareketleri_32x32.png" />
+    <Content Include="Resources\Birim_Kartlari_16x16.png" />
+    <Content Include="Resources\Birim_Kartlari_32x32.png" />
+    <Content Include="Resources\Blokeye_Alma_16x16.png" />
+    <Content Include="Resources\Blokeye_Alma_32x32.png" />
+    <Content Include="Resources\Bloke_Cozme_16x16.png" />
+    <Content Include="Resources\Bloke_Cozme_32x32.png" />
+    <Content Include="Resources\Bolge_Kartlari_16x16.png" />
+    <Content Include="Resources\Bolge_Kartlari_32x32.png" />
+    <Content Include="Resources\Cari_Hareketleri_16x16.png" />
+    <Content Include="Resources\Cari_Hareketleri_32x32.png" />
+    <Content Include="Resources\Cari_Hesap_Ekstresi_16x16.png" />
+    <Content Include="Resources\Cari_Hesap_Ekstresi_32x32.png" />
+    <Content Include="Resources\Cari_Kartlari_16x16.png" />
+    <Content Include="Resources\Cari_Kartlari_32x32.png" />
+    <Content Include="Resources\Cek_Senet_Ekle_16x16.png" />
+    <Content Include="Resources\Cek_Senet_Ekle_32x32.png" />
+    <Content Include="Resources\Cikis_16x16.png" />
+    <Content Include="Resources\Cikis_32x32.png" />
+    <Content Include="Resources\Departman_Kartlari_16x16.png" />
+    <Content Include="Resources\Departman_Kartlari_32x32.png" />
+    <Content Include="Resources\Depo_Kartlari_16x16.png" />
+    <Content Include="Resources\Depo_Kartlari_32x32.png" />
+    <Content Include="Resources\Depo_Transferi_16x16.png" />
+    <Content Include="Resources\Depo_Transferi_32x32.png" />
+    <Content Include="Resources\Duzenle_16x16.png" />
+    <Content Include="Resources\Duzenle_32x32.png" />
+    <Content Include="Resources\Ekler_16x16.png" />
+    <Content Include="Resources\Ekler_32x32.png" />
+    <Content Include="Resources\Excel_Dosyalari_16x16.png" />
+    <Content Include="Resources\Excel_Dosyalari_32x32.png" />
+    <Content Include="Resources\Excel_Dosyasi_Formatli_16x16.png" />
+    <Content Include="Resources\Excel_Dosyasi_Formatli_32x32.png" />
+    <Content Include="Resources\Excel_Dosyasi_Formatsiz_16x16.png" />
+    <Content Include="Resources\Excel_Dosyasi_Formatsiz_32x32.png" />
+    <Content Include="Resources\Excel_Dosyasi_Standart_16x16.png" />
+    <Content Include="Resources\Excel_Dosyasi_Standart_32x32.png" />
+    <Content Include="Resources\e_Belge_Gonder_16x16.png" />
+    <Content Include="Resources\e_Belge_Gonder_32x32.png" />
+    <Content Include="Resources\e_Belge_Kayitlari_16x16.png" />
+    <Content Include="Resources\e_Belge_Kayitlari_32x32.png" />
+    <Content Include="Resources\e_Fatura_API_Ayarlari_16x16.png" />
+    <Content Include="Resources\e_Fatura_API_Ayarlari_32x32.png" />
+    <Content Include="Resources\Faturaya_Cevir_16x16.png" />
+    <Content Include="Resources\Faturaya_Cevir_32x32.png" />
+    <Content Include="Resources\Filtrele_16x16.png" />
+    <Content Include="Resources\Filtrele_32x32.png" />
+    <Content Include="Resources\Filtre_Kartlari_16x16.png" />
+    <Content Include="Resources\Filtre_Kartlari_32x32.png" />
+    <Content Include="Resources\Fiyat_Listesi_Kartlari_16x16.png" />
+    <Content Include="Resources\Fiyat_Listesi_Kartlari_32x32.png" />
+    <Content Include="Resources\Gecikme_Aciklamalari_16x16.png" />
+    <Content Include="Resources\Gecikme_Aciklamalari_32x32.png" />
+    <Content Include="Resources\Geri_Al_16x16.png" />
+    <Content Include="Resources\Geri_Al_32x32.png" />
+    <Content Include="Resources\Geri_Odeme_Yap_16x16.png" />
+    <Content Include="Resources\Geri_Odeme_Yap_32x32.png" />
+    <Content Include="Resources\Gonder_16x16.png" />
+    <Content Include="Resources\Gonder_32x32.png" />
+    <Content Include="Resources\Hareket_Ekle_16x16.png" />
+    <Content Include="Resources\Hareket_Ekle_32x32.png" />
+    <Content Include="Resources\Hareket_Sil_16x16.png" />
+    <Content Include="Resources\Hareket_Sil_32x32.png" />
+    <Content Include="Resources\Haritada_Bul_16x16.png" />
+    <Content Include="Resources\Haritada_Bul_32x32.png" />
+    <Content Include="Resources\Hatirlatma_Onizle_Kopyala_16x16.png" />
+    <Content Include="Resources\Hatirlatma_Onizle_Kopyala_32x32.png" />
+    <Content Include="Resources\Hesap_Plani_Kartlari_16x16.png" />
+    <Content Include="Resources\Hesap_Plani_Kartlari_32x32.png" />
+    <Content Include="Resources\Ilce_Kartlari_16x16.png" />
+    <Content Include="Resources\Ilce_Kartlari_32x32.png" />
+    <Content Include="Resources\Il_Kartlari_16x16.png" />
+    <Content Include="Resources\Il_Kartlari_32x32.png" />
+    <Content Include="Resources\Indirim_Kartlari_16x16.png" />
+    <Content Include="Resources\Indirim_Kartlari_32x32.png" />
+    <Content Include="Resources\Indirim_Turu_Kartlari_16x16.png" />
+    <Content Include="Resources\Indirim_Turu_Kartlari_32x32.png" />
+    <Content Include="Resources\Iptal_16x16.png" />
+    <Content Include="Resources\Iptal_32x32.png" />
+    <Content Include="Resources\Iptal_Et_16x16.png" />
+    <Content Include="Resources\Iptal_Et_32x32.png" />
+    <Content Include="Resources\Iptal_Geri_Al_16x16.png" />
+    <Content Include="Resources\Iptal_Geri_Al_32x32.png" />
+    <Content Include="Resources\Irsaliyeye_Cevir_16x16.png" />
+    <Content Include="Resources\Irsaliyeye_Cevir_32x32.png" />
+    <Content Include="Resources\Irsaliye_Kartlari_16x16.png" />
+    <Content Include="Resources\Irsaliye_Kartlari_32x32.png" />
+    <Content Include="Resources\Karsiliksiz_Olarak_Isaretlenme_16x16.png" />
+    <Content Include="Resources\Karsiliksiz_Olarak_Isaretlenme_32x32.png" />
+    <Content Include="Resources\Kart_Duzenle_16x16.png" />
+    <Content Include="Resources\Kart_Duzenle_32x32.png" />
+    <Content Include="Resources\Kar_Zarar_Raporu_16x16.png" />
+    <Content Include="Resources\Kar_Zarar_Raporu_32x32.png" />
+    <Content Include="Resources\Kasa_Hareketleri_16x16.png" />
+    <Content Include="Resources\Kasa_Hareketleri_32x32.png" />
+    <Content Include="Resources\Kasa_Kartlari_16x16.png" />
+    <Content Include="Resources\Kasa_Kartlari_32x32.png" />
+    <Content Include="Resources\Kaydet_16x16.png" />
+    <Content Include="Resources\Kaydet_32x32.png" />
+    <Content Include="Resources\Kolonlar_16x16.png" />
+    <Content Include="Resources\Kolonlar_32x32.png" />
+    <Content Include="Resources\Kullanici_Ayarlarim_16x16.png" />
+    <Content Include="Resources\Kullanici_Ayarlarim_32x32.png" />
+    <Content Include="Resources\Kullanici_Kartlari_16x16.png" />
+    <Content Include="Resources\Kullanici_Kartlari_32x32.png" />
+    <Content Include="Resources\Kullanici_Sube_Yetkileri_16x16.png" />
+    <Content Include="Resources\Kullanici_Sube_Yetkileri_32x32.png" />
+    <Content Include="Resources\Kurum_Bilgileri_16x16.png" />
+    <Content Include="Resources\Kurum_Bilgileri_32x32.png" />
+    <Content Include="Resources\Mail_Parametreleri_16x16.png" />
+    <Content Include="Resources\Mail_Parametreleri_32x32.png" />
+    <Content Include="Resources\Makbuz_Kartlari_16x16.png" />
+    <Content Include="Resources\Makbuz_Kartlari_32x32.png" />
+    <Content Include="Resources\Marka_Kartlari_16x16.png" />
+    <Content Include="Resources\Marka_Kartlari_32x32.png" />
+    <Content Include="Resources\Masraf_Merkezi_Kartlari_16x16.png" />
+    <Content Include="Resources\Masraf_Merkezi_Kartlari_32x32.png" />
+    <Content Include="Resources\Muhasebe_Fisleri_16x16.png" />
+    <Content Include="Resources\Muhasebe_Fisleri_32x32.png" />
+    <Content Include="Resources\Odeme_Belgeleri_Portfoyu_16x16.png" />
+    <Content Include="Resources\Odeme_Belgeleri_Portfoyu_32x32.png" />
+    <Content Include="Resources\Odeme_Turu_Kartlari_16x16.png" />
+    <Content Include="Resources\Odeme_Turu_Kartlari_32x32.png" />
+    <Content Include="Resources\Onayla_16x16.png" />
+    <Content Include="Resources\Onayla_32x32.png" />
+    <Content Include="Resources\Ozel_Kod_Kartlari_16x16.png" />
+    <Content Include="Resources\Ozel_Kod_Kartlari_32x32.png" />
+    <Content Include="Resources\Parametreler_16x16.png" />
+    <Content Include="Resources\Parametreler_32x32.png" />
+    <Content Include="Resources\Pasif_Kartlar_16x16.png" />
+    <Content Include="Resources\Pasif_Kartlar_32x32.png" />
+    <Content Include="Resources\PDF_16x16.png" />
+    <Content Include="Resources\PDF_32x32.png" />
+    <Content Include="Resources\Personel_Kartlari_16x16.png" />
+    <Content Include="Resources\Personel_Kartlari_32x32.png" />
+    <Content Include="Resources\Promosyon_Kartlari_16x16.png" />
+    <Content Include="Resources\Promosyon_Kartlari_32x32.png" />
+    <Content Include="Resources\Rapor_Tasarimlari_16x16.png" />
+    <Content Include="Resources\Rapor_Tasarimlari_32x32.png" />
+    <Content Include="Resources\Rol_Kartlari_16x16.png" />
+    <Content Include="Resources\Rol_Kartlari_32x32.png" />
+    <Content Include="Resources\Satin_Alma_Fatura_Kartlari_16x16.png" />
+    <Content Include="Resources\Satin_Alma_Fatura_Kartlari_32x32.png" />
+    <Content Include="Resources\Satin_Alma_Irsaliye_Kartlari_16x16.png" />
+    <Content Include="Resources\Satin_Alma_Irsaliye_Kartlari_32x32.png" />
+    <Content Include="Resources\Satin_Alma_Siparis_Kartlari_16x16.png" />
+    <Content Include="Resources\Satin_Alma_Siparis_Kartlari_32x32.png" />
+    <Content Include="Resources\Satis_Faturasi_Kartlari_16x16.png" />
+    <Content Include="Resources\Satis_Faturasi_Kartlari_32x32.png" />
+    <Content Include="Resources\Satis_Raporu_16x16.png" />
+    <Content Include="Resources\Satis_Raporu_32x32.png" />
+    <Content Include="Resources\Secilenlerden_Siparis_Olustur_16x16.png" />
+    <Content Include="Resources\Secilenlerden_Siparis_Olustur_32x32.png" />
+    <Content Include="Resources\Sec_16x16.png" />
+    <Content Include="Resources\Sec_32x32.png" />
+    <Content Include="Resources\Sifreyi_E_Postayla_Gonder_16x16.png" />
+    <Content Include="Resources\Sifreyi_E_Postayla_Gonder_32x32.png" />
+    <Content Include="Resources\Sil_16x16.png" />
+    <Content Include="Resources\Sil_32x32.png" />
+    <Content Include="Resources\Siparis_Kartlari_16x16.png" />
+    <Content Include="Resources\Siparis_Kartlari_32x32.png" />
+    <Content Include="Resources\Siparis_Onerisi_16x16.png" />
+    <Content Include="Resources\Siparis_Onerisi_32x32.png" />
+    <Content Include="Resources\Stok_Durum_Raporu_16x16.png" />
+    <Content Include="Resources\Stok_Durum_Raporu_32x32.png" />
+    <Content Include="Resources\Stok_Hareketleri_16x16.png" />
+    <Content Include="Resources\Stok_Hareketleri_32x32.png" />
+    <Content Include="Resources\Stok_Kartlari_16x16.png" />
+    <Content Include="Resources\Stok_Kartlari_32x32.png" />
+    <Content Include="Resources\Sube_Kartlari_16x16.png" />
+    <Content Include="Resources\Sube_Kartlari_32x32.png" />
+    <Content Include="Resources\Tablo_Yazdir_16x16.png" />
+    <Content Include="Resources\Tablo_Yazdir_32x32.png" />
+    <Content Include="Resources\Tahakkuk_Yap_16x16.png" />
+    <Content Include="Resources\Tahakkuk_Yap_32x32.png" />
+    <Content Include="Resources\Tahsili_Imkansiz_Hale_Gelme_16x16.png" />
+    <Content Include="Resources\Tahsili_Imkansiz_Hale_Gelme_32x32.png" />
+    <Content Include="Resources\Tahsil_Etme_Banka_16x16.png" />
+    <Content Include="Resources\Tahsil_Etme_Banka_32x32.png" />
+    <Content Include="Resources\Tahsil_Etme_Kasa_16x16.png" />
+    <Content Include="Resources\Tahsil_Etme_Kasa_32x32.png" />
+    <Content Include="Resources\Tarih_Araligi_16x16.png" />
+    <Content Include="Resources\Tarih_Araligi_32x32.png" />
+    <Content Include="Resources\Tasarim_Degistir_16x16.png" />
+    <Content Include="Resources\Tasarim_Degistir_32x32.png" />
+    <Content Include="Resources\Tumunu_Sec_16x16.png" />
+    <Content Include="Resources\Tumunu_Sec_32x32.png" />
+    <Content Include="Resources\Tum_Secimleri_Kaldir_16x16.png" />
+    <Content Include="Resources\Tum_Secimleri_Kaldir_32x32.png" />
+    <Content Include="Resources\Txt_16x16.png" />
+    <Content Include="Resources\Txt_32x32.png" />
+    <Content Include="Resources\Urun_Grup_Kartlari_16x16.png" />
+    <Content Include="Resources\Urun_Grup_Kartlari_32x32.png" />
+    <Content Include="Resources\Urun_Kategorisi_Kartlari_16x16.png" />
+    <Content Include="Resources\Urun_Kategorisi_Kartlari_32x32.png" />
+    <Content Include="Resources\Vadesi_Gecen_Odemeler_16x16.png" />
+    <Content Include="Resources\Vadesi_Gecen_Odemeler_32x32.png" />
+    <Content Include="Resources\Varyant_Kartlari_16x16.png" />
+    <Content Include="Resources\Varyant_Kartlari_32x32.png" />
+    <Content Include="Resources\WhatsApp_SMS_Hatirlatma_Ayarlari_16x16.png" />
+    <Content Include="Resources\WhatsApp_SMS_Hatirlatma_Ayarlari_32x32.png" />
+    <Content Include="Resources\Word_16x16.png" />
+    <Content Include="Resources\Word_32x32.png" />
+    <Content Include="Resources\Yaslandirma_Raporu_16x16.png" />
+    <Content Include="Resources\Yaslandirma_Raporu_32x32.png" />
+    <Content Include="Resources\Yazdir_16x16.png" />
+    <Content Include="Resources\Yazdir_32x32.png" />
+    <Content Include="Resources\Yenile_16x16.png" />
+    <Content Include="Resources\Yenile_32x32.png" />
+    <Content Include="Resources\Yeni_16x16.png" />
+    <Content Include="Resources\Yeni_32x32.png" />
+    <Content Include="Resources\Yeni_Ekle_16x16.png" />
+    <Content Include="Resources\Yeni_Ekle_32x32.png" />
+    <Content Include="Resources\Yeni_Hareket_16x16.png" />
+    <Content Include="Resources\Yeni_Hareket_32x32.png" />
+    <Content Include="Resources\Yeni_Makbuz_16x16.png" />
+    <Content Include="Resources\Yeni_Makbuz_32x32.png" />
+    <Content Include="Resources\Yonetim_Paneli_16x16.png" />
+    <Content Include="Resources\Yonetim_Paneli_32x32.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.Web.WebView2.1.0.4078.44\build\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Web.WebView2.1.0.4078.44\build\Microsoft.Web.WebView2.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <Import Project="..\packages\Microsoft.Web.WebView2.1.0.4078.44\build\Microsoft.Web.WebView2.targets" Condition="Exists('..\packages\Microsoft.Web.WebView2.1.0.4078.44\build\Microsoft.Web.WebView2.targets')" />
+</Project>
