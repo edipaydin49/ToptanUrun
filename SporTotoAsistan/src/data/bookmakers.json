@@ -1,0 +1,9 @@
+{
+  "presets": [
+    { "id": "nesine", "name": "Nesine", "color": "#FFC800", "textColor": "#1a1a1a" },
+    { "id": "bilyoner", "name": "Bilyoner", "color": "#00A651", "textColor": "#ffffff" },
+    { "id": "misli", "name": "Misli", "color": "#2554C7", "textColor": "#ffffff" },
+    { "id": "iddaa", "name": "Iddaa", "color": "#E4032E", "textColor": "#ffffff" },
+    { "id": "diger", "name": "Diger", "color": "#6B7280", "textColor": "#ffffff" }
+  ]
+}
