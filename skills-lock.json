@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "google-maps-scraper": {
+      "commit": "6432a0ebf65fbc2a8cd56fb952b68e0514a6c78b",
+      "computedHash": "de9a9b3dc224154f0dd1f110726040c32a3460cde31671f8d651184b6262a627",
+      "skillPath": "skills/google-maps-scraper/SKILL.md",
+      "source": "gosom/google-maps-scraper",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
