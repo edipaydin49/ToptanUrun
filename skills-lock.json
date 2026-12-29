@@ -6,6 +6,13 @@
       "skillPath": "skills/google-maps-scraper/SKILL.md",
       "source": "gosom/google-maps-scraper",
       "sourceType": "github"
+    },
+    "instagram-profiles-scraper-api": {
+      "commit": "3510998b4579c5d15e4e7e75654e2ae5a2996539",
+      "computedHash": "4a6959369fe5cffcb7ae43d3356ff39e64b5c18da211f755ea118f46c6d5f840",
+      "skillPath": "SKILL.md",
+      "source": "data-pal-dev/instagram-profiles-scraper-api",
+      "sourceType": "github"
     }
   },
   "version": 2
